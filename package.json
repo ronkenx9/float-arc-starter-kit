@@ -1,0 +1,27 @@
+{
+  "name": "float-arc-starter-kit",
+  "version": "0.1.0",
+  "description": "Arc-builder starter kit for FLOAT yield routing. Add USYC yield to idle USDC in any Arc app.",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "compile": "hardhat compile",
+    "quickstart": "hardhat run scripts/quickstart.ts --network arcTestnet",
+    "clean": "hardhat clean"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@types/node": "^20.11.0",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.0",
+    "hardhat": "^2.22.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}
